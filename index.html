@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Evelin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Evelin, ¿sabías que llevamos <span id="minutes">...</span> minutos juntas?</h1>
+    <p>Y no dejo de sentirme tan feliz, porque tienes ese don, de volver todo mágico y volver real lo sublime. Te quiero, te quiero.</p>
+    
+    <div class="animation">
+      <div class="stick-figure girl">👧🏽</div>
+      <div class="stick-figure heart">💜</div>
+      <div class="stick-figure girl">👩🏻</div>
+    </div>
+
+    <div class="letter-container">
+      <button onclick="toggleLetter()">Haz clic para abrir la carta</button>
+      <div id="letter" class="letter hidden">
+        <p>Gracias por cuatro meses de magia, risa, complicidad y ternura. Por cada minuto compartido y por hacerme sentir tan profundamente querida. Esta es solo una pequeña forma de decirte que me encantas. Te amo en todos los colores pastel que existen.</p>
+      </div>
+    </div>
+  </div>
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2023/03/14/audio_d67e785261.mp3?filename=love-145795.mp3" type="audio/mpeg">
+    Tu navegador no soporta la reproducción de audio.
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
